@@ -7,28 +7,28 @@ require_relative "../lib/github_private_release_download_strategy"
 class Baker < Formula
   desc "Gateway that lets the Baker apps reach the agents on this machine"
   homepage "https://github.com/warike/baker"
-  version "0.9.2"
+  version "0.9.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/warike/baker/releases/download/v0.9.2/baker_0.9.2_darwin_arm64.tar.gz", using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "16ed9d7de909b6c9c9c41446ced0733682f62f06d1f0aa3b3a250277401464b6"
+      url "https://github.com/warike/baker/releases/download/v0.9.3/baker_0.9.3_darwin_arm64.tar.gz", using: GitHubPrivateReleaseDownloadStrategy
+      sha256 "a2d452ed97e96d8bb21cff98b3feda55be2b1f1053b8de13466eb79a30b93897"
     end
     on_intel do
-      url "https://github.com/warike/baker/releases/download/v0.9.2/baker_0.9.2_darwin_amd64.tar.gz", using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "bfad5442714c16a98bf8948f5563011bb2214dd2d46826294aec249fe5f10424"
+      url "https://github.com/warike/baker/releases/download/v0.9.3/baker_0.9.3_darwin_amd64.tar.gz", using: GitHubPrivateReleaseDownloadStrategy
+      sha256 "b8c7ca864bc51b32e2b4984115a08bed611127e3a13cbbe0052d2ad36caf3165"
     end
   end
 
   # Agent chats and routines do not start on Linux: their sandbox is macOS only (ADR 0039).
   on_linux do
     on_arm do
-      url "https://github.com/warike/baker/releases/download/v0.9.2/baker_0.9.2_linux_arm64.tar.gz", using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "c732ef7677a470d0a7af255c37091189eecedb8df5016112109fc409d1b04ff7"
+      url "https://github.com/warike/baker/releases/download/v0.9.3/baker_0.9.3_linux_arm64.tar.gz", using: GitHubPrivateReleaseDownloadStrategy
+      sha256 "f1faf32fd6a6720c549b12a22bb0d5dddb79863e4fcf616f3bdaf12dfd89558a"
     end
     on_intel do
-      url "https://github.com/warike/baker/releases/download/v0.9.2/baker_0.9.2_linux_amd64.tar.gz", using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "b1a40b431e614521f5acb19343b07b7ebadfe33efa1e1ecbe4be3ce4b7d25d18"
+      url "https://github.com/warike/baker/releases/download/v0.9.3/baker_0.9.3_linux_amd64.tar.gz", using: GitHubPrivateReleaseDownloadStrategy
+      sha256 "b5e192a69ccfbe24aa0fce00d44c37c66f74294b08b022ca9a3fae05d021731a"
     end
   end
 
